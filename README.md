@@ -43,7 +43,7 @@ extra_hosts:
 
 ### Docker compose files
 
-Here are docker-compose.yml files to support different applications. The Nginx configurations could be helpful here
+Here are compose.yaml files to support different applications.
 
 Additional docker compose files can be found at [PAPAMICA](https://github.com/PAPAMICA/docker-compose-collection)
 
