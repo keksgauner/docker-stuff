@@ -62,7 +62,7 @@ Additional Pterodactyl images can be found at [Software-Noob](https://github.com
 
 These Pterodactyl images probably exist because of this repository [keksgauner/eggs](https://github.com/keksgauner/eggs)
 
-### CloudNet [AMD64]
+### CloudNet
 
 > [!NOTE]
 > The CloudNet image has moved next to its egg: [keksgauner/eggs/minecraft/cloudnet/image](https://github.com/keksgauner/eggs/tree/master/minecraft/cloudnet/image)
