@@ -66,7 +66,3 @@ These Pterodactyl images probably exist because of this repository [keksgauner/e
 
 > [!NOTE]
 > The CloudNet image has moved next to its egg: [keksgauner/eggs/minecraft/cloudnet/image](https://github.com/keksgauner/eggs/tree/master/minecraft/cloudnet/image)
-
-- [CloudNet](https://github.com/keksgauner/eggs/tree/master/minecraft/cloudnet/image)
-  - `keksgauner/cloudnet:latest`
-  - `hub.docker.com/r/keksgauner/cloudnet`
